@@ -1,44 +1,25 @@
-EDM-MODEL-EXAM-QUESTION-3
-AIM
-To sketch the given drawing with dimensions using Fusion 360 tool.
+**EDM-MODEL-EXAM-QUESTION-3**
 
-REQUIREMENTS
-Autodesk Fusion 360
+**AIM**
+To create and dimension the given 2D sketch and prepare an ISO-standard drawing using Autodesk Fusion 360.
 
-Windows 10
+**REQUIREMENTS**
 
-16 GB of RAM
+* Autodesk Fusion 360
+* Windows 10 (16 GB RAM)
+* Internet: 2.5 Mbps+ download, 500 Kbps+ upload
 
-2.5 Mbps or faster download; 500 Kbps or faster upload
+**PROCEDURE**
 
-PROCEDURE:
+1. Open a new file in Fusion 360 and click **Create Sketch**.
+2. Select the required sketch plane (XY, XZ, or YZ).
+3. Draw the basic geometry using sketch tools (**Line, Circle, Arc, Rectangle, Polygon**, etc.).
+4. Edit and refine the geometry using modify tools (**Trim, Mirror, Move**, etc.) and apply the required dimensions and constraints.
+5. Use the **Inspect** tool to verify all sketch dimensions.
+6. Click **Finish Sketch** once the sketch is complete and fully defined.
+7. Switch to **Drawing** mode (`From Design`), set the standard to **ISO**, place the views with dimensions, and finalize the drawing sheet.
 
-1.Open a new file and select the Sketch option.
 
-2.Select the appropriate plane for sketching.
-
-3.Use sketching features (Line, Circle, Arc, Rectangle, Polygon, etc.) to draw the given sketch.
-
-
-<img width="508" height="535" alt="image" src="https://github.com/user-attachments/assets/af4cd017-34d9-4502-9247-5106f08a17e7" />
-
-5.Use sketch modifying features (Trim, Mirror, Move, etc.) to edit the sketch.
-
-<img width="357" height="447" alt="image" src="https://github.com/user-attachments/assets/086a139e-f43d-445d-96f5-41b39733796b" />
-
-6.Use the Inspect feature to measure the dimensions of the sketch.
-
-<img width="517" height="577" alt="image" src="https://github.com/user-attachments/assets/2b84481e-366c-45d0-8f7f-f46328679124" />
-
-7.After completing the sketch, select Finish Sketch.
-
-<img width="598" height="280" alt="image" src="https://github.com/user-attachments/assets/9f50e093-e84e-49d0-8aea-c288bb7a0920" />
-
-8.Switch to Drawing mode and prepare the drawing according to ISO standards.
-
-<img width="488" height="560" alt="image" src="https://github.com/user-attachments/assets/aff23b79-4f93-410b-8e62-b1587e19343a" />
-
-<img width="468" height="510" alt="image" src="https://github.com/user-attachments/assets/17d68cd5-8353-4ea9-8540-50f70ca8b06e" />
 
 SKETCHES:
 
@@ -52,5 +33,7 @@ output:
 <img width="978" height="691" alt="image" src="https://github.com/user-attachments/assets/2a288137-61e0-45a7-bbec-c5b1eb31a2ed" />
 
 
+**RESULT**
+The given sketch was drawn, dimensioned, verified, and converted into an ISO-standard drawing in Autodesk Fusion 360.
 
 
